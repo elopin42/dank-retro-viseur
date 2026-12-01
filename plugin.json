@@ -3,6 +3,7 @@
   "name": "Retro Viseur",
   "description": "Rétroviseur : un clic sur l'icône de la barre ouvre un petit popup avec le flux de ta caméra, comme un rétroviseur",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "elopin42",
   "icon": "video_camera_front",
   "type": "widget",

@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -39,7 +40,7 @@ PluginComponent {
     }
 
     horizontalBarPill: Component {
-        DankIcon {
+        DIcon {
             name: "video_camera_front"
             size: root.iconSize
             color: Theme.primary
@@ -48,7 +49,7 @@ PluginComponent {
     }
 
     verticalBarPill: Component {
-        DankIcon {
+        DIcon {
             name: "video_camera_front"
             size: root.iconSize
             color: Theme.primary
@@ -150,7 +151,7 @@ PluginComponent {
                     spacing: Theme.spacingS
                     visible: content.devices.length === 0
 
-                    DankIcon {
+                    DIcon {
                         name: "videocam_off"
                         size: Theme.iconSizeLarge
                         color: Theme.surfaceVariantText
@@ -191,7 +192,7 @@ PluginComponent {
                         }
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "flip"
                         iconSize: Theme.iconSizeSmall
                         iconColor: Theme.surfaceText
@@ -201,7 +202,7 @@ PluginComponent {
                         }
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "flip_camera_android"
                         iconSize: Theme.iconSizeSmall
                         iconColor: Theme.surfaceText
@@ -215,7 +216,7 @@ PluginComponent {
                     }
                 }
 
-                DankActionButton {
+                DActionButton {
                     anchors.bottom: parent.bottom
                     anchors.right: parent.right
                     anchors.margins: Theme.spacingS
